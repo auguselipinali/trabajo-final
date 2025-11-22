@@ -1,0 +1,16 @@
+# Ignorar node_modules de todos los proyectos
+**/node_modules
+
+# Carpetas de build (si las hubiera)
+**/dist
+**/build
+
+# Expo
+app-mobile/.expo
+
+# Archivos de entorno
+backend/.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
